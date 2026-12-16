@@ -74,3 +74,5 @@
 	provider = generic
 [http "http://bms-tfs-01"]
 	allowNTLMAuth = true
+[credential "https://azuredevops.bmsystem.se"]
+	provider = generic

@@ -3,8 +3,8 @@
   "terminal.integrated.defaultProfile.windows": "PowerShell",
   "terminal.integrated.profiles.windows": {
     "PowerShell": {
-      "path": "pwsh.exe"
-    }
+      "path": "pwsh.exe",
+    },
   },
   "editor.fontFamily": "JetBrains Mono, Consolas, 'Courier New', monospace",
   "editor.fontLigatures": true,
@@ -26,23 +26,25 @@
     "https://anthropic.com": true,
     "https://biomejs.dev": true,
     "https://developer.microsoft.com/json-schemas/": true,
+    "https://inlang.com": true,
     "https://json-schema.org/": true,
     "https://json.schemastore.org/": true,
     "https://raw.githubusercontent.com/": true,
     "https://raw.githubusercontent.com/devcontainers/spec/": true,
     "https://raw.githubusercontent.com/microsoft/vscode/": true,
     "https://schemastore.azurewebsites.net/": true,
-    "https://www.schemastore.org/": true
+    "https://spec.openapis.org/": true,
+    "https://www.schemastore.org/": true,
   },
   "editor.formatOnSave": true,
   "claudeCode.useTerminal": true,
   "[json]": {
-    "editor.defaultFormatter": "vscode.json-language-features"
+    "editor.defaultFormatter": "vscode.json-language-features",
   },
   "security.workspace.trust.untrustedFiles": "open",
   "github.copilot.chat.agentDebugLog.enabled": true,
   "[jsonc]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "workbench.colorTheme": "Visual Studio 2019 Dark",
   "gitlens.ai.model": "vscode",
@@ -51,10 +53,10 @@
   "git.mergeEditor": true,
   "git.terminalGitEditor": true,
   "[typescript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "[typescriptreact]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "git.ignoreRebaseWarning": true,
   "git.openRepositoryInParentFolders": "always",
@@ -66,10 +68,10 @@
     "mailto",
     "vscode",
     "vscode-insiders",
-    "docker-desktop"
+    "docker-desktop",
   ],
   "remote.autoForwardPortsSource": "hybrid",
   "redhat.telemetry.enabled": true,
   "terminal.integrated.mouseWheelScrollSensitivity": 3,
-  "terminal.integrated.gpuAcceleration": "off"
+  "terminal.integrated.gpuAcceleration": "off",
 }
