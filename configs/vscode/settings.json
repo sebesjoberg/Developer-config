@@ -34,6 +34,7 @@
     "https://raw.githubusercontent.com/microsoft/vscode/": true,
     "https://schemastore.azurewebsites.net/": true,
     "https://spec.openapis.org/": true,
+    "https://unpkg.com": true,
     "https://www.schemastore.org/": true,
   },
   "editor.formatOnSave": true,
@@ -47,8 +48,6 @@
     "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "workbench.colorTheme": "Visual Studio 2019 Dark",
-  "gitlens.ai.model": "vscode",
-  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
   "diffEditor.ignoreTrimWhitespace": false,
   "git.mergeEditor": true,
   "git.terminalGitEditor": true,
@@ -74,4 +73,6 @@
   "redhat.telemetry.enabled": true,
   "terminal.integrated.mouseWheelScrollSensitivity": 3,
   "terminal.integrated.gpuAcceleration": "off",
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmDelete": false,
 }
